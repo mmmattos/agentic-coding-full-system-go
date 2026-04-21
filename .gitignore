@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual env
+.venv/
+venv/
+
+# Generated projects (ignore agent output)
+project_agentic_coded_full_system_go/
+
+# OS
+.DS_Store
