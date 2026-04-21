@@ -3,7 +3,7 @@ import shutil
 
 
 def write_files(base, file_map: dict):
-    # 🔥 CLEAN previous generation
+    # CLEAN previous generation
     if os.path.exists(base):
         shutil.rmtree(base)
 

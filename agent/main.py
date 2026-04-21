@@ -82,7 +82,7 @@ def main():
         # SUCCESS
         # --------------------------------------------------
         if test_ok and valid:
-            print("✅ SUCCESS: System validated")
+            print("SUCCESS: System validated")
             return
 
         # --------------------------------------------------
@@ -98,13 +98,13 @@ def main():
             stagnation = 0
 
         if stagnation >= MAX_STAGNATION:
-            print("🛑 Stopping: no further progress")
+            print("Stopping: no further progress")
             return
 
         previous_error = current_error
         error = current_error
 
-    print("❌ FAILED: Max attempts reached")
+    print("FAILED: Max attempts reached")
 
 
 if __name__ == "__main__":

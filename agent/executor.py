@@ -36,7 +36,7 @@ def run_backend(workdir):
     # --------------------------------------------------
     out, err = process.communicate()
 
-    print("\n❌ BACKEND ERROR:")
+    print("\nBACKEND ERROR:")
     print(err or out)
 
     return False, None, err or out
